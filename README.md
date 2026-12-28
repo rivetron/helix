@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="logo.svg" alt="Helix Logo">
+  <img src="logo.svg" alt="helix Logo">
 </p>
 
-# 🎪 Helix
+# 🎪 helix
 
-![Go Version](https://img.shields.io/badge/Go-1.25%2B-00ADD8?logo=go&logoColor=white)
+![Go Version](https://img.shields.io/badge/Go-1.27%2B-00ADD8?logo=go&logoColor=white)
 ![Pre-commit](https://img.shields.io/badge/Pre--commit-hooks-FAB040?logo=precommit&logoColor=white)
 ![Commitlint](https://img.shields.io/badge/Commitlint-enforced-000000?logo=commitlint&logoColor=white)
 ![Testing](https://img.shields.io/badge/Testing-enabled-success?logo=go&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow?logo=open-source-initiative&logoColor=white)
 
-**Helix** is a structured Go starter template designed for building modular, maintainable, and scalable applications. It follows Go best practices and industry standards to help you bootstrap production-ready projects with minimal setup.
+**helix** is a structured Go starter template designed for building modular, maintainable, and scalable applications. It follows Go best practices and industry standards to help you bootstrap production-ready projects with minimal setup.
 
 ---
 
@@ -32,7 +32,7 @@
 
 Ensure you have the following installed:
 
-- **Go**: v1.25 or later
+- **Go**: v1.27 or later
 - **Make**: For running build commands (optional)
 
 ---
@@ -76,5 +76,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE.md) fi
 
 - Inspired by **Go best practices** and **clean architecture principles**
 - Built for developers who value **maintainable** and **scalable** code
-- Named **Helix** for its spiral structure that represents growth and evolution
+- Named **helix** for its spiral structure that represents growth and evolution
 - Made with ❤️ to accelerate Go development and reduce boilerplate
